@@ -1,2 +1,3 @@
 Welcome to the wikipy wiki!
 [[File:https://user-images.githubusercontent.com/109913126/211601474-696c48e0-04d5-49bb-a91a-610ef2d8f44f.png]]
+/folder
